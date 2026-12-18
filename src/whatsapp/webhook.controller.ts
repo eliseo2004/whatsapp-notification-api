@@ -17,7 +17,9 @@ import { createHmac, timingSafeEqual } from 'crypto';
 import { Request } from 'express';
 import { WebhookService } from './webhook.service';
 import { WHATSAPP_ERRORS } from '../common/constants/error.constants';
+import { ApiExcludeController } from '@nestjs/swagger';
 
+@ApiExcludeController()
 @Controller('whatsapp/webhook')
 export class WebhookController {
   private readonly logger = new Logger(WebhookController.name);
