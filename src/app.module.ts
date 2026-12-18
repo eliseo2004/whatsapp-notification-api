@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
-import { WhatsappModule } from './modules/whatsapp.module';
+import { WhatsappModule } from './whatsapp/whatsapp.module';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { configLoader } from './config/config-loader';
 import { envSchema } from './config/env-schema';
