@@ -10,7 +10,6 @@ export const envSchema = Joi.object({
   DB_NAME: Joi.string().required(),
 
   API_KEY: Joi.string().min(32).required(),
-  PLATFORM_URL: Joi.string().uri().required(),
   API_WHATSAPP_TOKEN: Joi.string().required(),
   PHONE_NUMBER_ID: Joi.string().required(),
   WEBHOOK_VERIFY_TOKEN: Joi.string().required(),

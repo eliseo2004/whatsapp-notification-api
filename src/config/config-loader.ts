@@ -10,7 +10,6 @@ export const configLoader = () => ({
   },
 
   apiKey: process.env.API_KEY,
-  platformUrl: process.env.PLATFORM_URL,
   whatsapp: {
     apiToken: process.env.API_WHATSAPP_TOKEN,
     phoneNumberId: process.env.PHONE_NUMBER_ID,
